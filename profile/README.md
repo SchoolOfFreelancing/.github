@@ -1,9 +1,13 @@
 <h1 align="center">School of Freelancing</h1>
 <h2 align="center">Built by Freelancers, for Freelancers.</h2>
 
+<p align="center">
+  <b>Practical Linux, VoIP, SMS, DevOps, Cybersecurity & AI Training and Technical Support — From Comilla, Bangladesh to the Global Marketplace.</b>
+</p>
+
 ## About Us
 
-**School of Freelancing** provides Practical Linux, VoIP, SMS, DevOps, Cybersecurity & AI Training and Technical Support — From Comilla, Bangladesh to the Global Marketplace.
+**School of Freelancing** provides practical Linux and AI training, Linux system administration education, and professional IT infrastructure support for freelancers, professionals, and businesses worldwide.
 
 Since 2015, we have focused on Free and Open Source Software (FOSS), helping people develop real-world technical skills in Linux, Ubuntu Server, cloud computing, DevOps, Docker, cybersecurity, VoIP, SMS gateways, AI tools, self-hosted AI, and AI infrastructure.
 
