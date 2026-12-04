@@ -1,5 +1,3 @@
-# School of Freelancing
-
 <h1 align="center">School of Freelancing</h1>
 <h2 align="center">Built by Freelancers, for Freelancers.</h2>
 
